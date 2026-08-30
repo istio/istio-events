@@ -45,7 +45,7 @@ draft: false
 
 <h4>This is the complete program of sessions for IstioCon 2022. Times appear in your local timezone.</h4>
 
-<p>You can also see the <a href="/istiocon-2022/schedule/grid">schedule in grid format</a>.</p>
+<p>You can also see the <a href="{{ .Site.BaseURL }}schedule/grid">schedule in grid format</a>.</p>
 <h4>Filter by language</h4>
 <div class="color-code-list mb-4" id="language-buttons">
   <button type="button" class="btn btn-lang color-code-item all" style="background-color: #b0b0b0;" onclick="showLang(this, 'all')">All</button>
